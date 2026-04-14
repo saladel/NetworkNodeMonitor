@@ -10,7 +10,7 @@ A UIKit-based iOS application built for the Linc technical assessment. The app a
 2. Open `NetworkNodeMonitor.xcodeproj` in Xcode
 3. In the project navigator, open `Info.plist` and confirm the `BASE_URL` key is set to:
    ```
-   https://network.free.beeceptor.com/nodes
+   https://network.free.beeceptor.com
    ```
 4. Select a simulator or connected device running **iOS 16+**
 5. Press `Cmd + R` to build and run
