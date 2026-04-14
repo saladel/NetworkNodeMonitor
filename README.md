@@ -36,7 +36,7 @@ The app follows the **MVVM (Model-View-ViewModel)**
 
 ## Trade-offs & What I Would Improve
 
-- **Persistence** — The app currently fetches fresh data on every launch. Adding a local cache with `UserDefaults` or `CoreData` would allow the last known node list to display while a new fetch is in progress.
+- **Persistence** — The app currently fetches fresh data on every launch. Adding a local cache with `UserDefaults` or `CoreData` would allow for an Offline First approach.
 - **Pagination** — The current implementation loads all nodes in a single request. For a production environment with hundreds of nodes, paginated fetching would be necessary.
 - **Unit Tests** — The `NetworkServiceProtocol` was structured specifically to make the ViewModel testable with a mock service. Given more time, I would add XCTest coverage for `filterNodes` and the error state logic.
 - **Pull to Refresh** — A `UIRefreshControl` on the table view would be a natural addition for manually re-triggering the fetch.
@@ -49,6 +49,7 @@ Claude (Anthropic) was used during this project to assist with:
 - `NSLayoutConstraint` for `NodeDetailViewController`.
 - Generation of mock JSON Data used for Mock API tests.
 - Clearing errors encounterd while developing.
+- Code review
 
 
 [🔝](#table-of-contents--network-node-monitor)
